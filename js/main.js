@@ -251,7 +251,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const confirmFullVersionBtn = document.getElementById('confirmFullVersionBtn');
 
     // URLs for downloads (Google Drive links)
-    const launcherUrl = 'https://www.dropbox.com/scl/fi/bkfzeosh8y3uzjalqolqv/rw3.exe?rlkey=x4gywk6yeuuc35pji01htn3bt&st=a5spncyd&dl=0';
+    const launcherUrl = 'https://www.dropbox.com/scl/fi/b7hj0zpot43d4tekpjuqa/rw3.exe?rlkey=e5adck4dlxj2rco4oeehzhnnf&st=94vbtp00&dl=0';
     const fullVersionUrl = 'https://drive.google.com/drive/folders/1VQrQQyfAvUEyaseRcxL0cC56gc3i0Wuf?usp=sharing';
 
     // Close buttons
